@@ -1,0 +1,15 @@
+{
+  "what": "A dream-tape sampler. Play six kits of homemade sounds and ten in-key instruments, catch them on a 9-second tape loop, then bend it: backwards, slower, chopped, repeated, frozen into a cloud, worn away. A paper collage face sleeps, dreams and changes with everything you do.",
+  "displayname": "LUCID TAPE",
+  "author": "PonkFM",
+  "kinds": [
+    "groove",
+    "synth"
+  ],
+  "devices": [
+    "m-vave-fm-1"
+  ],
+  "image": "docs/card.png",
+  "sounds": "none",
+  "color": "#B4A0F0"
+}
