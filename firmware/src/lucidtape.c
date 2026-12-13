@@ -449,7 +449,7 @@ static void app_main(void)
 
         /* the encoders */
         if ((e = fm1_enc_take(ENC_PRESETS)) != 0) {
-            if (set.mode == 2u) { g_win_pos = (uint8_t)(((int32_t)g_win_pos + e) & 15); { char s[6]; put_u(s, g_win_pos + 1u); popup("WINDOW AT", s, -1); } }
+            if (set.mode == 2u) { g_win_pos = (uint8_t)(((int32_t)g_win_pos + e) & 15); { char s[12]; put_u(s, g_win_pos + 1u); popup("WINDOW AT", s, -1); } }
             else { kit_set((uint32_t)(((int32_t)set.kit + e % (int32_t)N_KIT + (int32_t)N_KIT) % (int32_t)N_KIT), 1); dirty = 1; t_change = fm1_ms; }
         }
         if ((e = fm1_enc_take(ENC_SELECT)) != 0) {
@@ -489,7 +489,7 @@ static void app_main(void)
             tempo_seen = t_tempo_seq;
             clk_tempo = (t_tempo_val + 5u) / 10u;
             set.tempo = (uint8_t)clk_tempo;
-            { char s[8]; put_u(s, clk_tempo); popup("LOOP CLOSED  TEMPO", s, -1); }
+            { char s[12]; put_u(s, clk_tempo); popup("LOOP CLOSED  TEMPO", s, -1); }
         }
 
         /* what the music did: the face hears it */

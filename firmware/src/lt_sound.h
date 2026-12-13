@@ -22,7 +22,7 @@ typedef struct {
 } snd_t;
 
 /* times, made for 16-frame chunks at 44.1 kHz: AT(ms) an attack, DK(ms) a decay to -60 dB */
-#define AT(ms) ((uint16_t)((ms) ? 23778u / (ms) : 65535u))
+#define AT(ms) ((uint16_t)((ms) ? 23778u / ((ms) + !(ms)) : 65535u))   /* (+ !(ms): no division by zero, even unused) */
 #define DK(ms) ((uint16_t)(65536u - 164234u / (ms)))
 #define RT(x100) ((uint16_t)((x100) * 4096u / 100u))     /* a frequency ratio, Q12 */
 #define LV(pct) ((uint16_t)((pct) * 327u))                 /* a level, Q15 */
