@@ -1,0 +1,60 @@
+# LUCID TAPE on the host: pads, the groove, a loop, then the tape bent every way
+0 shot
+300 keys 0x1
+420 keys 0
+700 keys 0x10
+800 keys 0
+1100 keys 0x100
+1300 keys 0
+1800 keys 0x2000
+2600 keys 0
+2700 shot
+3000 btn 12
+3400 btn 13
+3600 keys 0x8000
+3800 keys 0
+4200 keys 0x40000
+4400 keys 0
+4800 keys 0x100000
+5000 keys 0
+5400 keys 0x400000
+5700 keys 0
+6000 keys 0x800
+6300 keys 0
+6600 keys 0x2000000
+6900 keys 0
+7200 keys 0x100
+7400 keys 0
+7800 keys 0x20000
+8000 keys 0
+8300 shot
+8800 btn 13
+12000 shot
+13000 btn 2
+14500 shot
+16000 btn 2
+16500 enc 2 -3
+18500 shot
+19500 enc 2 3
+20000 btn 3
+20100 btn 3
+21000 keys 0x10
+21800 keys 0
+22200 shot
+22500 keys 0x80000
+23500 keys 0
+23600 shot
+24000 keys 0x800000
+25500 keys 0
+26000 btn 5
+27000 shot
+28500 btn 5
+29000 btn 10
+31500 shot
+32000 btn 10
+32500 enc 0 2
+33500 shot
+34500 enc 0 -2
+35000 enc 1 3
+36000 shot
+39000 end
