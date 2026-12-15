@@ -11,5 +11,6 @@
   ],
   "image": "docs/card.png",
   "sounds": "none",
-  "color": "#B4A0F0"
+  "color": "#B4A0F0",
+  "verify": "hub-dde8159e"
 }
